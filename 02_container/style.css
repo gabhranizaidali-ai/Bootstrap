@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 3px dotted red;
+}
+
+.container-fulid {
+  border: 4px dashed blue;
+}
+
+.container-lg,
+.container-fulid-xl {
+  border: 2px solid green;
+}
