@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 4px solid blue;
+}
+
+.row {
+  border: 5px  dotted yellowgreen;
+  height: 90px;
+}
