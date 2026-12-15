@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 6px solid skyblue;
+}
+
+.row {
+  border: 5px solid orange;
+}
+
+.col {
+  border: 4px dotted darkblue;
+  height: 100px;
+}
+
+.col-1 {
+  border: 4px dashed yellow;
+}
+
+
+.col-3,.col-4,.col-5,.col-12{
+    border: 4px dotted lightgreen;
+}
