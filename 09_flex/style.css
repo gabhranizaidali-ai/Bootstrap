@@ -1,0 +1,27 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  color: white;
+}
+
+.container {
+  border: 5px solid white;
+}
+
+.row {
+  border: 3px solid yellow;
+}
+
+.col-md-3 {
+  border: 3px dotted lightgreen;
+  height: 100px;
+}
+
+.specificRow {
+  height: 300px;
+}
