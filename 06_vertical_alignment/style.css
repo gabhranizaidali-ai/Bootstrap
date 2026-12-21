@@ -1,0 +1,18 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  border: 3px solid lightblue;
+}
+
+.row {
+  border: 3px solid lightgreen;
+}
+
+.col-2 {
+  border: 3px solid yellowgreen;
+  height: 200px;
+}
